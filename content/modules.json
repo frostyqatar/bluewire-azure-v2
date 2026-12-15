@@ -1,0 +1,142 @@
+[
+  {
+    "n": 1,
+    "id": "networking",
+    "title": "Networking Foundations",
+    "blurb": "Start here: how Azure networks fit together — virtual networks, subnets, routes and gateways.",
+    "topics": 10
+  },
+  {
+    "n": 2,
+    "id": "hybrid",
+    "title": "Connecting to Azure (Hybrid)",
+    "blurb": "How your office and Azure talk privately: VPNs, ExpressRoute and routing between them.",
+    "topics": 9
+  },
+  {
+    "n": 3,
+    "id": "dns",
+    "title": "DNS & Private Connections",
+    "blurb": "How names become addresses, and how private endpoints keep traffic off the public internet.",
+    "topics": 9
+  },
+  {
+    "n": 4,
+    "id": "loadbalancing",
+    "title": "Load Balancing & Traffic",
+    "blurb": "How one address serves many servers — and stays fast, healthy and reliable.",
+    "topics": 10
+  },
+  {
+    "n": 5,
+    "id": "firewall",
+    "title": "Firewall & Network Security",
+    "blurb": "How Azure inspects, allows and blocks traffic, and how to organise those rules.",
+    "topics": 10
+  },
+  {
+    "n": 6,
+    "id": "compute",
+    "title": "Virtual Machines & Compute",
+    "blurb": "The building blocks of Azure compute: VMs, scale sets, images and secure boot.",
+    "topics": 10
+  },
+  {
+    "n": 7,
+    "id": "storage",
+    "title": "Azure Storage",
+    "blurb": "Blobs, files, disks — and all the ways Azure keeps your data safe and available.",
+    "topics": 11
+  },
+  {
+    "n": 8,
+    "id": "entra",
+    "title": "Entra ID & Authentication",
+    "blurb": "How sign-in works in Azure: OAuth, tokens, app registrations and managed identities.",
+    "topics": 12
+  },
+  {
+    "n": 9,
+    "id": "identity",
+    "title": "Identity Security & Access",
+    "blurb": "Who can do what: roles, PIM, Conditional Access, access reviews and just-in-time access.",
+    "topics": 11
+  },
+  {
+    "n": 10,
+    "id": "keyvault",
+    "title": "Key Vault & Cryptography",
+    "blurb": "Secrets, keys and certificates — how Azure protects the keys to your data.",
+    "topics": 10
+  },
+  {
+    "n": 11,
+    "id": "appservice",
+    "title": "App Service & Serverless",
+    "blurb": "Run code without managing servers: plans, slots, Functions, Logic Apps and API Management.",
+    "topics": 11
+  },
+  {
+    "n": 12,
+    "id": "aks",
+    "title": "Containers & AKS",
+    "blurb": "Images, pods and clusters: how containers run and talk to each other on Azure.",
+    "topics": 15
+  },
+  {
+    "n": 13,
+    "id": "databases",
+    "title": "Azure Databases",
+    "blurb": "Managed databases: SQL, PostgreSQL, Cosmos DB, high availability and performance.",
+    "topics": 13
+  },
+  {
+    "n": 14,
+    "id": "messaging",
+    "title": "Messaging & Events",
+    "blurb": "How apps talk without waiting: queues, events, Service Bus, Event Hubs, retries and idempotency.",
+    "topics": 12
+  },
+  {
+    "n": 15,
+    "id": "iac",
+    "title": "Infrastructure as Code",
+    "blurb": "Describe your Azure resources in files and let tools build them safely and repeatably.",
+    "topics": 12
+  },
+  {
+    "n": 16,
+    "id": "devops",
+    "title": "DevOps & CI/CD",
+    "blurb": "Ship changes safely and automatically: repos, pipelines, deployments and rollback.",
+    "topics": 13
+  },
+  {
+    "n": 17,
+    "id": "monitoring",
+    "title": "Monitoring & Observability",
+    "blurb": "See what your workloads are doing with logs, metrics, traces, queries and alerts.",
+    "topics": 13
+  },
+  {
+    "n": 18,
+    "id": "backup",
+    "title": "Backup & Disaster Recovery",
+    "blurb": "Prepare for the bad day: backups, replication, failover, RPO/RTO and recovery drills.",
+    "topics": 12
+  },
+  {
+    "n": 19,
+    "id": "governance",
+    "title": "Governance & Architecture",
+    "blurb": "Keep a large Azure estate organised, compliant and under control.",
+    "topics": 14
+  },
+  {
+    "n": 20,
+    "id": "troubleshooting",
+    "title": "Advanced Troubleshooting",
+    "blurb": "A calm, step-by-step toolkit for diagnosing real Azure problems.",
+    "topics": 17
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "bluewire-azure-v2",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Bluewire v2 - Azure lessons, explained simply.",
+  "scripts": {
+    "content": "node tools/build-content.mjs",
+    "dev": "vite",
+    "build": "node tools/build-content.mjs && vite build",
+    "preview": "vite preview --port 4220",
+    "audit": "node tools/audit.mjs",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "devDependencies": {
+    "@fontsource-variable/fraunces": "^5.1.0",
+    "@fontsource-variable/inter": "^5.1.0",
+    "@fontsource-variable/jetbrains-mono": "^5.1.0",
+    "gh-pages": "^6.3.0",
+    "vite": "^6.0.0"
+  }
+}
